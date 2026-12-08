@@ -1,0 +1,30 @@
+product_key,credit_type,disbursement_type,init_transaction_code,application_process_type,is_cross_sell_flag,is_debit_card_flag,product_category,is_unknown_member
+-1,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,true
+1,CAL,GBA,CASH,BO,false,Unknown,Cash Loan,false
+2,CAL,GBA,CASH,BO,true,Unknown,Cash Loan,false
+3,CAL,GBA,CASH,FO,false,Unknown,Cash Loan,false
+4,CAL,GBA,CASH,FO,true,Unknown,Cash Loan,false
+5,CAL,GBA,CASH,Unknown,false,Unknown,Cash Loan,false
+6,CAL,GBA,CASH,Unknown,true,Unknown,Cash Loan,false
+7,CAL,Unknown,CASH,FO,false,Unknown,Cash Loan,false
+8,CAL,Unknown,CASH,FO,true,Unknown,Cash Loan,false
+9,COL,SBA,POS,BO,false,Unknown,Consumer POS Loan,false
+10,COL,SBA,POS,FO,false,Unknown,Consumer POS Loan,false
+11,COL,SBA,POS,FO,true,Unknown,Consumer POS Loan,false
+12,COL,SBA,POS,Unknown,false,Unknown,Consumer POS Loan,false
+13,COL,Unknown,POS,FO,false,Unknown,Consumer POS Loan,false
+14,COL,Unknown,POS,FO,true,Unknown,Consumer POS Loan,false
+15,REL,DD,NDF,BO,false,false,Revolving Credit,false
+16,REL,DD,NDF,BO,true,false,Revolving Credit,false
+17,REL,DD,NDF,FO,false,false,Revolving Credit,false
+18,REL,DD,NDF,FO,true,false,Revolving Credit,false
+19,REL,DD,NDF,Unknown,false,false,Revolving Credit,false
+20,REL,DD,NDF,Unknown,true,false,Revolving Credit,false
+21,REL,GBA,NDF,FO,true,false,Revolving Credit,false
+22,REL,SBA,POS,FO,false,false,Revolving Credit,false
+23,REL,Unknown,NDF,BO,true,false,Revolving Credit,false
+24,REL,Unknown,NDF,FO,false,false,Revolving Credit,false
+25,REL,Unknown,NDF,FO,true,false,Revolving Credit,false
+26,REL,Unknown,POS,FO,false,false,Revolving Credit,false
+27,REL,Unknown,POS,FO,true,false,Revolving Credit,false
+28,Unknown,SBA,Unknown,FO,false,Unknown,Unknown,false

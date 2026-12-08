@@ -1,0 +1,104 @@
+risk_profile_key,cb_summary_status,hc_dpd_tier,hc_dpd_tier_sort,last_prev_app_status,last_prev_app_status_label,recent_reject_flag,recent_reject_sort,is_unknown_member
+-1,Unknown,Unknown,99,Unknown,Unknown,Unknown,99,true
+1,CB Summary Matched,0 DPD,2,A,A - Approved & Active,No Rejects (9m),1,false
+2,CB Summary Matched,0 DPD,2,A,A - Approved & Active,Prior Rejects (9m),2,false
+3,CB Summary Matched,0 DPD,2,D,D - Denied / Cancelled,No Rejects (9m),1,false
+4,CB Summary Matched,0 DPD,2,D,D - Denied / Cancelled,Prior Rejects (9m),2,false
+5,CB Summary Matched,0 DPD,2,K,K - Approved & Closed,No Rejects (9m),1,false
+6,CB Summary Matched,0 DPD,2,K,K - Approved & Closed,Prior Rejects (9m),2,false
+7,CB Summary Matched,0 DPD,2,N,"N - Approved, Not Activated",No Rejects (9m),1,false
+8,CB Summary Matched,0 DPD,2,N,"N - Approved, Not Activated",Prior Rejects (9m),2,false
+9,CB Summary Matched,0 DPD,2,No Prior HC App,No Prior HC App,No Rejects (9m),1,false
+10,CB Summary Matched,0 DPD,2,P,P - Other,No Rejects (9m),1,false
+11,CB Summary Matched,0 DPD,2,P,P - Other,Prior Rejects (9m),2,false
+12,CB Summary Matched,0 DPD,2,Q,Q - Other,No Rejects (9m),1,false
+13,CB Summary Matched,0 DPD,2,R,R - Other,No Rejects (9m),1,false
+14,CB Summary Matched,0 DPD,2,S,S - Other,No Rejects (9m),1,false
+15,CB Summary Matched,0 DPD,2,S,S - Other,Prior Rejects (9m),2,false
+16,CB Summary Matched,0 DPD,2,T,T - Terminated,No Rejects (9m),1,false
+17,CB Summary Matched,0 DPD,2,T,T - Terminated,Prior Rejects (9m),2,false
+18,CB Summary Matched,1-30 DPD,3,A,A - Approved & Active,No Rejects (9m),1,false
+19,CB Summary Matched,1-30 DPD,3,A,A - Approved & Active,Prior Rejects (9m),2,false
+20,CB Summary Matched,1-30 DPD,3,D,D - Denied / Cancelled,No Rejects (9m),1,false
+21,CB Summary Matched,1-30 DPD,3,D,D - Denied / Cancelled,Prior Rejects (9m),2,false
+22,CB Summary Matched,1-30 DPD,3,K,K - Approved & Closed,No Rejects (9m),1,false
+23,CB Summary Matched,1-30 DPD,3,K,K - Approved & Closed,Prior Rejects (9m),2,false
+24,CB Summary Matched,1-30 DPD,3,L,L - Other,No Rejects (9m),1,false
+25,CB Summary Matched,1-30 DPD,3,N,"N - Approved, Not Activated",No Rejects (9m),1,false
+26,CB Summary Matched,1-30 DPD,3,N,"N - Approved, Not Activated",Prior Rejects (9m),2,false
+27,CB Summary Matched,1-30 DPD,3,P,P - Other,No Rejects (9m),1,false
+28,CB Summary Matched,1-30 DPD,3,P,P - Other,Prior Rejects (9m),2,false
+29,CB Summary Matched,1-30 DPD,3,Q,Q - Other,No Rejects (9m),1,false
+30,CB Summary Matched,1-30 DPD,3,R,R - Other,No Rejects (9m),1,false
+31,CB Summary Matched,1-30 DPD,3,R,R - Other,Prior Rejects (9m),2,false
+32,CB Summary Matched,1-30 DPD,3,S,S - Other,No Rejects (9m),1,false
+33,CB Summary Matched,1-30 DPD,3,S,S - Other,Prior Rejects (9m),2,false
+34,CB Summary Matched,1-30 DPD,3,T,T - Terminated,No Rejects (9m),1,false
+35,CB Summary Matched,1-30 DPD,3,T,T - Terminated,Prior Rejects (9m),2,false
+36,CB Summary Matched,> 30 DPD,4,A,A - Approved & Active,No Rejects (9m),1,false
+37,CB Summary Matched,> 30 DPD,4,A,A - Approved & Active,Prior Rejects (9m),2,false
+38,CB Summary Matched,> 30 DPD,4,D,D - Denied / Cancelled,No Rejects (9m),1,false
+39,CB Summary Matched,> 30 DPD,4,D,D - Denied / Cancelled,Prior Rejects (9m),2,false
+40,CB Summary Matched,> 30 DPD,4,H,H - Other,No Rejects (9m),1,false
+41,CB Summary Matched,> 30 DPD,4,K,K - Approved & Closed,No Rejects (9m),1,false
+42,CB Summary Matched,> 30 DPD,4,K,K - Approved & Closed,Prior Rejects (9m),2,false
+43,CB Summary Matched,> 30 DPD,4,L,L - Other,No Rejects (9m),1,false
+44,CB Summary Matched,> 30 DPD,4,L,L - Other,Prior Rejects (9m),2,false
+45,CB Summary Matched,> 30 DPD,4,N,"N - Approved, Not Activated",No Rejects (9m),1,false
+46,CB Summary Matched,> 30 DPD,4,N,"N - Approved, Not Activated",Prior Rejects (9m),2,false
+47,CB Summary Matched,> 30 DPD,4,Q,Q - Other,No Rejects (9m),1,false
+48,CB Summary Matched,> 30 DPD,4,R,R - Other,No Rejects (9m),1,false
+49,CB Summary Matched,> 30 DPD,4,S,S - Other,No Rejects (9m),1,false
+50,CB Summary Matched,> 30 DPD,4,S,S - Other,Prior Rejects (9m),2,false
+51,CB Summary Matched,> 30 DPD,4,T,T - Terminated,No Rejects (9m),1,false
+52,CB Summary Matched,> 30 DPD,4,T,T - Terminated,Prior Rejects (9m),2,false
+53,CB Summary Matched,No Prior HC DPD,1,D,D - Denied / Cancelled,Prior Rejects (9m),2,false
+54,CB Summary Matched,No Prior HC DPD,1,N,"N - Approved, Not Activated",No Rejects (9m),1,false
+55,CB Summary Matched,No Prior HC DPD,1,No Prior HC App,No Prior HC App,No Rejects (9m),1,false
+56,CB Summary Matched,No Prior HC DPD,1,S,S - Other,No Rejects (9m),1,false
+57,CB Summary Matched,No Prior HC DPD,1,S,S - Other,Prior Rejects (9m),2,false
+58,CB Summary Matched,No Prior HC DPD,1,T,T - Terminated,No Rejects (9m),1,false
+59,CB Summary Matched,No Prior HC DPD,1,T,T - Terminated,Prior Rejects (9m),2,false
+60,No CB Summary,0 DPD,2,A,A - Approved & Active,No Rejects (9m),1,false
+61,No CB Summary,0 DPD,2,A,A - Approved & Active,Prior Rejects (9m),2,false
+62,No CB Summary,0 DPD,2,D,D - Denied / Cancelled,No Rejects (9m),1,false
+63,No CB Summary,0 DPD,2,D,D - Denied / Cancelled,Prior Rejects (9m),2,false
+64,No CB Summary,0 DPD,2,K,K - Approved & Closed,No Rejects (9m),1,false
+65,No CB Summary,0 DPD,2,K,K - Approved & Closed,Prior Rejects (9m),2,false
+66,No CB Summary,0 DPD,2,N,"N - Approved, Not Activated",No Rejects (9m),1,false
+67,No CB Summary,0 DPD,2,N,"N - Approved, Not Activated",Prior Rejects (9m),2,false
+68,No CB Summary,0 DPD,2,No Prior HC App,No Prior HC App,No Rejects (9m),1,false
+69,No CB Summary,0 DPD,2,Q,Q - Other,No Rejects (9m),1,false
+70,No CB Summary,0 DPD,2,S,S - Other,No Rejects (9m),1,false
+71,No CB Summary,0 DPD,2,T,T - Terminated,No Rejects (9m),1,false
+72,No CB Summary,0 DPD,2,T,T - Terminated,Prior Rejects (9m),2,false
+73,No CB Summary,1-30 DPD,3,A,A - Approved & Active,No Rejects (9m),1,false
+74,No CB Summary,1-30 DPD,3,A,A - Approved & Active,Prior Rejects (9m),2,false
+75,No CB Summary,1-30 DPD,3,D,D - Denied / Cancelled,No Rejects (9m),1,false
+76,No CB Summary,1-30 DPD,3,D,D - Denied / Cancelled,Prior Rejects (9m),2,false
+77,No CB Summary,1-30 DPD,3,K,K - Approved & Closed,No Rejects (9m),1,false
+78,No CB Summary,1-30 DPD,3,K,K - Approved & Closed,Prior Rejects (9m),2,false
+79,No CB Summary,1-30 DPD,3,N,"N - Approved, Not Activated",No Rejects (9m),1,false
+80,No CB Summary,1-30 DPD,3,N,"N - Approved, Not Activated",Prior Rejects (9m),2,false
+81,No CB Summary,1-30 DPD,3,S,S - Other,No Rejects (9m),1,false
+82,No CB Summary,1-30 DPD,3,S,S - Other,Prior Rejects (9m),2,false
+83,No CB Summary,1-30 DPD,3,T,T - Terminated,No Rejects (9m),1,false
+84,No CB Summary,1-30 DPD,3,T,T - Terminated,Prior Rejects (9m),2,false
+85,No CB Summary,> 30 DPD,4,A,A - Approved & Active,No Rejects (9m),1,false
+86,No CB Summary,> 30 DPD,4,A,A - Approved & Active,Prior Rejects (9m),2,false
+87,No CB Summary,> 30 DPD,4,D,D - Denied / Cancelled,No Rejects (9m),1,false
+88,No CB Summary,> 30 DPD,4,D,D - Denied / Cancelled,Prior Rejects (9m),2,false
+89,No CB Summary,> 30 DPD,4,H,H - Other,No Rejects (9m),1,false
+90,No CB Summary,> 30 DPD,4,K,K - Approved & Closed,No Rejects (9m),1,false
+91,No CB Summary,> 30 DPD,4,K,K - Approved & Closed,Prior Rejects (9m),2,false
+92,No CB Summary,> 30 DPD,4,L,L - Other,No Rejects (9m),1,false
+93,No CB Summary,> 30 DPD,4,N,"N - Approved, Not Activated",No Rejects (9m),1,false
+94,No CB Summary,> 30 DPD,4,N,"N - Approved, Not Activated",Prior Rejects (9m),2,false
+95,No CB Summary,> 30 DPD,4,Q,Q - Other,No Rejects (9m),1,false
+96,No CB Summary,> 30 DPD,4,S,S - Other,No Rejects (9m),1,false
+97,No CB Summary,> 30 DPD,4,T,T - Terminated,No Rejects (9m),1,false
+98,No CB Summary,> 30 DPD,4,T,T - Terminated,Prior Rejects (9m),2,false
+99,No CB Summary,No Prior HC DPD,1,D,D - Denied / Cancelled,Prior Rejects (9m),2,false
+100,No CB Summary,No Prior HC DPD,1,N,"N - Approved, Not Activated",No Rejects (9m),1,false
+101,No CB Summary,No Prior HC DPD,1,No Prior HC App,No Prior HC App,No Rejects (9m),1,false
+102,No CB Summary,No Prior HC DPD,1,T,T - Terminated,No Rejects (9m),1,false
