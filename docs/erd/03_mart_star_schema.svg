@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" style="font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif; background: #f8fafc;">
+  <defs>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="110%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/></filter>
+  </defs>
+  <text x="40" y="30" font-size="16" font-weight="700" fill="#0f172a">Credit Risk &amp; Product Intelligence Platform — MART Star Schema (Power BI Import Core)</text>
+  <text x="1240" y="30" text-anchor="end" font-size="12" fill="#475569">0 unmatched keys · 0 fan-out · 1,526,659 applications</text>
+
+  <!-- Connectors -->
+  <path d="M 320 145 L 440 245" stroke="#64748b" stroke-width="2" fill="none"/>
+  <path d="M 320 475 L 440 375" stroke="#64748b" stroke-width="2" fill="none"/>
+  <path d="M 960 145 L 840 245" stroke="#64748b" stroke-width="2" fill="none"/>
+  <path d="M 960 475 L 840 375" stroke="#64748b" stroke-width="2" fill="none"/>
+  <path d="M 640 480 L 640 545" stroke="#64748b" stroke-width="2" stroke-dasharray="5,4" fill="none"/>
+  <path d="M 180 240 L 180 595 L 440 595" stroke="#0f766e" stroke-width="1.8" fill="none"/>
+
+  <!-- dim_credit_product -->
+  <g filter="url(#sh)">
+    <rect x="40" y="60" width="280" height="180" rx="8" fill="#fff" stroke="#cbd5e1"/>
+    <path d="M 40 68 Q 40 60 48 60 L 312 60 Q 320 60 320 68 L 320 106 L 40 106 Z" fill="#0f766e"/>
+    <text x="54" y="82" font-size="13.5" font-weight="700" fill="#fff">mart.dim_credit_product</text>
+    <text x="54" y="98" font-size="10.5" fill="#ccfbf1">29 rows (28 + Unknown -1)</text>
+    <text x="54" y="126" font-size="11.5" font-weight="700" fill="#92400e">PK  product_key (INTEGER)</text>
+    <text x="54" y="148" font-size="11.5" fill="#1e293b">credit_type / disbursement_type</text>
+    <text x="54" y="170" font-size="11.5" fill="#1e293b">init_transaction_code</text>
+    <text x="54" y="192" font-size="11.5" fill="#1e293b">is_cross_sell_flag / is_debit_card_flag</text>
+    <text x="54" y="214" font-size="11.5" fill="#1e293b">product_category</text>
+  </g>
+
+  <!-- dim_date -->
+  <g filter="url(#sh)">
+    <rect x="960" y="60" width="280" height="180" rx="8" fill="#fff" stroke="#cbd5e1"/>
+    <path d="M 960 68 Q 960 60 968 60 L 1232 60 Q 1240 60 1240 68 L 1240 106 L 960 106 Z" fill="#0f766e"/>
+    <text x="974" y="82" font-size="13.5" font-weight="700" fill="#fff">mart.dim_date</text>
+    <text x="974" y="98" font-size="10.5" fill="#ccfbf1">644 rows (2019-01-01..2020-10-05)</text>
+    <text x="974" y="126" font-size="11.5" font-weight="700" fill="#92400e">PK  date_key (DATE)</text>
+    <text x="974" y="148" font-size="11.5" fill="#1e293b">year / quarter / year_quarter</text>
+    <text x="974" y="170" font-size="11.5" fill="#1e293b">decision_month (YYYYMM)</text>
+    <text x="974" y="192" font-size="11.5" fill="#1e293b">week_num (0-91) / week_start_date</text>
+    <text x="974" y="214" font-size="11.5" fill="#1e293b">is_weekend / is_partial_month_flag</text>
+  </g>
+
+  <!-- dim_applicant_segment -->
+  <g filter="url(#sh)">
+    <rect x="40" y="380" width="280" height="180" rx="8" fill="#fff" stroke="#cbd5e1"/>
+    <path d="M 40 388 Q 40 380 48 380 L 312 380 Q 320 380 320 388 L 320 426 L 40 426 Z" fill="#4338ca"/>
+    <text x="54" y="402" font-size="13.5" font-weight="700" fill="#fff">mart.dim_applicant_segment</text>
+    <text x="54" y="418" font-size="10.5" fill="#e0e7ff">4,699 rows (Primary applicant + -1)</text>
+    <text x="54" y="446" font-size="11.5" font-weight="700" fill="#92400e">PK  applicant_segment_key (INTEGER)</text>
+    <text x="54" y="468" font-size="11.5" fill="#1e293b">sex / age_band (20-25..56-76)</text>
+    <text x="54" y="490" font-size="11.5" fill="#1e293b">income_band / income_type</text>
+    <text x="54" y="512" font-size="11.5" fill="#1e293b">employment_length_band / family_state</text>
+    <text x="54" y="534" font-size="11.5" fill="#1e293b">age_band_sort / income_band_sort</text>
+  </g>
+
+  <!-- dim_risk_profile -->
+  <g filter="url(#sh)">
+    <rect x="960" y="380" width="280" height="180" rx="8" fill="#fff" stroke="#cbd5e1"/>
+    <path d="M 960 388 Q 960 380 968 380 L 1232 380 Q 1240 380 1240 388 L 1240 426 L 960 426 Z" fill="#4338ca"/>
+    <text x="974" y="402" font-size="13.5" font-weight="700" fill="#fff">mart.dim_risk_profile</text>
+    <text x="974" y="418" font-size="10.5" fill="#e0e7ff">103 rows (102 + Unknown -1)</text>
+    <text x="974" y="446" font-size="11.5" font-weight="700" fill="#92400e">PK  risk_profile_key (INTEGER)</text>
+    <text x="974" y="468" font-size="11.5" fill="#1e293b">cb_summary_status</text>
+    <text x="974" y="490" font-size="11.5" fill="#1e293b">hc_dpd_tier / hc_dpd_tier_sort</text>
+    <text x="974" y="512" font-size="11.5" fill="#1e293b">last_prev_app_status / label</text>
+    <text x="974" y="534" font-size="11.5" fill="#1e293b">recent_reject_flag</text>
+  </g>
+
+  <!-- fact_application -->
+  <g filter="url(#sh)">
+    <rect x="440" y="130" width="400" height="350" rx="10" fill="#fff" stroke="#1d4ed8" stroke-width="1.8"/>
+    <path d="M 440 140 Q 440 130 450 130 L 830 130 Q 840 130 840 140 L 840 182 L 440 182 Z" fill="#1d4ed8"/>
+    <text x="456" y="154" font-size="15" font-weight="700" fill="#fff">mart.fact_application</text>
+    <text x="456" y="172" font-size="11" fill="#dbeafe">1,526,659 rows · Grain: 1 row per case_id</text>
+    <text x="456" y="204" font-size="12" font-weight="700" fill="#92400e">PK  case_id (BIGINT)</text>
+    <text x="456" y="226" font-size="11.5" font-weight="700" fill="#3730a3">FK  date_key, product_key, applicant_segment_key, risk_profile_key</text>
+    <text x="456" y="252" font-size="11.5" fill="#1e293b">Outcome: target (0/1), is_default (47,994 defaults = 3.1437%)</text>
+    <text x="456" y="274" font-size="11.5" fill="#1e293b">Loan: credit_amount, disbursed_credit_amount, monthly_annuity, eir</text>
+    <text x="456" y="296" font-size="11.5" fill="#1e293b">Applicant: age_years, primary_income_amount, annuity_to_income_ratio</text>
+    <text x="456" y="318" font-size="11.5" fill="#1e293b">Internal Risk: current_debt, total_debt, max_dpd_tolerance, pct_late_1d</text>
+    <text x="456" y="340" font-size="11.5" fill="#1e293b">CB Summary: has_cb_summary_flag, cb_coverage_segment, cb_queries_30d/360d</text>
+    <text x="456" y="362" font-size="11.5" fill="#1e293b">Prev Apps (case_id): prev_app_cnt, prev_approved_cnt, prev_denied_cnt</text>
+    <text x="456" y="384" font-size="11.5" fill="#1e293b">CB-A (MAX/SUM): cba_existing_debt_outstanding, cba_existing_debt_overdue</text>
+    <text x="456" y="406" font-size="11.5" fill="#1e293b">CB-B (case_id): cbb_record_cnt, cbb_debt_value_sum, cbb_overdue_value_sum</text>
+    <text x="456" y="428" font-size="11.5" fill="#1e293b">Deposits: deposit_net_balance, deposit_positive_balance, has_neg_flag</text>
+    <text x="456" y="450" font-size="11.5" fill="#1e293b">Debit/Other: debit_turnover_180d, debit_turnover_30d, other_deposit_balance</text>
+  </g>
+
+  <!-- fact_monthly_portfolio_snapshot -->
+  <g filter="url(#sh)">
+    <rect x="440" y="545" width="400" height="125" rx="8" fill="#fff" stroke="#cbd5e1"/>
+    <path d="M 440 553 Q 440 545 448 545 L 832 545 Q 840 545 840 553 L 840 588 L 440 588 Z" fill="#0369a1"/>
+    <text x="456" y="567" font-size="13.5" font-weight="700" fill="#fff">mart.fact_monthly_portfolio_snapshot</text>
+    <text x="456" y="582" font-size="10.5" fill="#e0f2fe">315 rows · Grain: (decision_month, product_key)</text>
+    <text x="456" y="608" font-size="11.5" font-weight="700" fill="#92400e">PK  (decision_month, product_key) · FK product_key</text>
+    <text x="456" y="630" font-size="11.5" fill="#1e293b">application_cnt, default_cnt, observed_default_rate_pct</text>
+    <text x="456" y="652" font-size="11.5" fill="#1e293b">total_credit_amount, avg_credit_amount, avg_applicant_income</text>
+  </g>
+</svg>
