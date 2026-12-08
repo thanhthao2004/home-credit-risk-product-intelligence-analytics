@@ -1,0 +1,125 @@
+erDiagram
+    CORE_APPLICATION {
+        BIGINT case_id PK "Unique application identifier"
+        DATE date_decision "Loan decision date"
+        INTEGER decision_month "YYYYMM"
+        INTEGER decision_year "Year of decision"
+        INTEGER decision_quarter "Quarter 1-4"
+        INTEGER decision_week_num "Relative week number"
+        SMALLINT target "0 = repaid, 1 = default"
+        BOOLEAN is_default "target = 1"
+    }
+
+    CORE_APPLICATION_STATIC {
+        BIGINT case_id PK,FK "1:1 with application"
+        VARCHAR credit_type "COL, CAL, REL"
+        VARCHAR disbursement_type "SBA, GBA, DD"
+        DOUBLE credit_amount "Loan amount or limit"
+        DOUBLE monthly_annuity "Monthly annuity"
+        DOUBLE effective_interest_rate "EIR"
+        DOUBLE current_debt "Current internal debt"
+        DOUBLE max_dpd_tolerance "Max historical DPD"
+        DOUBLE num_installments "Pre-aggregated installments"
+        DOUBLE pct_installments_paid_late_1d "Late installment ratio"
+    }
+
+    CORE_APPLICATION_CB_SUMMARY {
+        BIGINT case_id PK,FK "1:0..1 with application"
+        DATE cb_birth_date "CB birth date"
+        VARCHAR cb_education_code "External education code"
+        VARCHAR cb_marital_status_code "External marital code"
+        DOUBLE cb_contracts_sum "CB contract total value"
+        DOUBLE cb_queries_30d "Bureau inquiries 30d"
+        DOUBLE cb_queries_360d "Bureau inquiries 360d"
+        DOUBLE tax_deductions_sum "Tax registry deduction sum"
+        VARCHAR cb_risk_assessment_band "External risk band"
+    }
+
+    CORE_PERSON {
+        BIGINT case_id PK,FK "Application ID"
+        BIGINT num_group1 PK "0=primary applicant, >0=related"
+        BOOLEAN is_primary_applicant "num_group1 = 0"
+        VARCHAR role_code "CL, PE, EM"
+        DATE birth_date "Applicant birth date"
+        VARCHAR sex "F or M"
+        VARCHAR income_type "Employment/income category"
+        DOUBLE main_occupation_income "Primary income amount"
+        VARCHAR employment_length_band "Tenure band"
+        VARCHAR employment_industry "Industry sector"
+    }
+
+    CORE_PREVIOUS_APPLICATION {
+        BIGINT case_id PK,FK "Current application ID"
+        BIGINT num_group1 PK "Previous app sequence"
+        DATE creation_date "Prior app creation date"
+        DATE approval_date "Prior app approval date"
+        VARCHAR status_code "D, K, A, T, N, Q"
+        VARCHAR credit_type "COL, CAL, REL"
+        DOUBLE credit_amount "Prior credit amount"
+        DOUBLE outstanding_debt "Prior outstanding debt"
+        DOUBLE actual_dpd "Actual DPD on prior contract"
+        DOUBLE max_dpd_tolerance "Max DPD with tolerance"
+    }
+
+    CORE_CREDIT_BUREAU_A_RECORD {
+        BIGINT case_id PK,FK "Current application ID"
+        BIGINT num_group1 PK "CB-A slot index"
+        DATE refresh_date "CB public source update date"
+        VARCHAR active_contract_status "Active contract status"
+        DOUBLE active_total_amount "Active contract amount"
+        DOUBLE active_outstanding_amount "Active outstanding debt"
+        DOUBLE active_overdue_amount "Active past-due amount"
+        DOUBLE active_dpd_max "Active max DPD"
+        VARCHAR closed_contract_status "Closed contract status"
+        DOUBLE closed_total_amount "Closed contract amount"
+        DOUBLE closed_dpd_max "Closed max DPD"
+    }
+
+    CORE_CREDIT_BUREAU_B_RECORD {
+        BIGINT case_id PK,FK "Current application ID"
+        BIGINT num_group1 PK "CB-B contract index"
+        DATE contract_date "Contract start date"
+        DATE contract_maturity_date "Contract end date"
+        VARCHAR contract_status_code "Contract status"
+        DOUBLE credit_amount "Active credit amount"
+        DOUBLE debt_value "Outstanding debt"
+        DOUBLE debt_past_due_value "Unpaid overdue debt"
+        DOUBLE dpd_max "Max DPD"
+    }
+
+    CORE_DEPOSIT_ACCOUNT {
+        BIGINT case_id PK,FK "Current application ID"
+        BIGINT num_group1 PK "Deposit account index"
+        DOUBLE deposit_amount "Deposit balance amount"
+        DATE opening_date "Account opening date"
+        DATE contract_end_date "Contract end date"
+    }
+
+    CORE_DEBIT_CARD {
+        BIGINT case_id PK,FK "Current application ID"
+        BIGINT num_group1 PK "Debit card index"
+        DATE opening_date "Card opening date"
+        DOUBLE avg_balance_180d "180d avg balance"
+        DOUBLE turnover_180d "180d turnover"
+        DOUBLE turnover_30d "30d turnover"
+    }
+
+    CORE_OTHER_PRODUCT {
+        BIGINT case_id PK,FK "Current application ID"
+        BIGINT num_group1 PK "Other product index (0)"
+        DOUBLE debit_incoming_amount "Incoming debit flows"
+        DOUBLE debit_outgoing_amount "Outgoing debit flows"
+        DOUBLE deposit_balance "Client deposit balance"
+        DOUBLE deposit_incoming_amount "Incoming deposit flows"
+        DOUBLE deposit_outgoing_amount "Outgoing deposit flows"
+    }
+
+    CORE_APPLICATION ||--|| CORE_APPLICATION_STATIC : "1:1 internal profile"
+    CORE_APPLICATION ||--o| CORE_APPLICATION_CB_SUMMARY : "1:0..1 external CB summary (98.28%)"
+    CORE_APPLICATION ||--|{ CORE_PERSON : "1:1..N persons & contacts"
+    CORE_APPLICATION ||--o{ CORE_PREVIOUS_APPLICATION : "1:0..N prior Home Credit apps (80.01%)"
+    CORE_APPLICATION ||--o{ CORE_CREDIT_BUREAU_A_RECORD : "1:0..N CB-A records (90.80%)"
+    CORE_APPLICATION ||--o{ CORE_CREDIT_BUREAU_B_RECORD : "1:0..N CB-B records (2.39%)"
+    CORE_APPLICATION ||--o{ CORE_DEPOSIT_ACCOUNT : "1:0..N deposit accounts (6.89%)"
+    CORE_APPLICATION ||--o{ CORE_DEBIT_CARD : "1:0..N debit cards (7.32%)"
+    CORE_APPLICATION ||--o| CORE_OTHER_PRODUCT : "1:0..1 other flows (3.35%)"

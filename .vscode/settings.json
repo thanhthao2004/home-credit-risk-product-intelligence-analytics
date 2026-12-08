@@ -1,0 +1,14 @@
+{
+    "duckdb.databases": [
+        {
+            "alias": "home_credit",
+            "type": "file",
+            "path": "/Users/tranthithanhthao/Documents/GitHub/home-credit-risk-product-intelligence-analytics/database/home_credit.duckdb",
+            "attached": true
+        }
+    ],
+    "duckdb.defaultDatabase": "home_credit",
+    "duckdb.explorer.ignoredSchemas": [
+        "demo"
+    ]
+}
