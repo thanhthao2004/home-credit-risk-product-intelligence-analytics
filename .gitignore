@@ -1,29 +1,23 @@
-# Python & Virtual Environments
+# Python
 .venv/
 __pycache__/
 *.py[cod]
-*.egg-info/
 
-# Kaggle & Raw Data (never commit large competition files)
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# Large datasets
 data/downloads/
 data/raw/
 data/processed/
 
-# DuckDB database files
-database/*.duckdb
+# Database files
+# database/*.duckdb
 database/*.duckdb.wal
-database/*.duckdb.tmp
+database/*.db
 
-# Credentials & secrets
-.env
-kaggle.json
-*.pem
-*.key
-
-# Exports & logs
-exports/
-logs/
-
-# OS / IDE
+# Temporary files
 .DS_Store
-*.swp
+*.log
